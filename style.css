@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import url('<link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Press+Start+2P&display=swap" rel="stylesheet">');
+
+
+body {
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url("https://i.pinimg.com/736x/91/ba/e7/91bae78736874a16a28a283562ad25b4.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    font-family: 'Press Start 2P', cursive;
+}
+
+h1 {
+    text-align: center;
+    text-shadow: 5px 4px 5px rgb(240, 135, 193);
+    font-size: 100px;
+    font-family: 'Press Start 2P', cursive;
+
+    color: white;
+    margin-top: 100px;
+}
+p{
+    font-size:70px;
+    color: rgb(54, 54, 54);
+}
+button{
+    font-size:51px;
+    border: 3px;
+    border-radius: 50px;
+    color: rgb(109, 167, 221);
+    background-color: rgb(12, 72, 201);
+    background-image:url("https://i.pinimg.com/736x/d1/43/88/d14388b8e4cf97be04861388c672415b.jpg");
+    font-family: 'Mea Culpa';
+}
+button:hover{
+    background-image:url("https://i.pinimg.com/736x/24/c5/2f/24c52fe93d588ad9c68ed77354df9e20.jpg");
+    color: rgb(13, 13, 77);
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.question{
+    display:none;
+    border: 3px solid rgb(255, 138, 230);
+    border-radius:50px;
+    background-color:rgb(231, 106, 221);
+    width: 50%;
+    margin: 20px auto;
+    opacity: 0.9;
+    padding:10px;
+}
+.zone{
+border: 3px solid rgb(255, 138, 230);
+border-radius:50px;
+background-color:rgb(255, 0, 234);
+width: 50%;
+margin: 20px auto;
+padding:10px;
+}
+.zone1{
+    background-image:url(4e988e02ecf4e3a17237cc1189d1973a.jpg);
+    color:rgb(248, 201, 114);
+}
+.next{
+    color: rgb(31, 255, 236);
+    background-color: rgb(32, 136, 150);
+    padding:10px;
+}
